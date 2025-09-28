@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="about.html">Hakkımızda</a>
+    <a href="services.html">Hizmetler</a>
+    <a href="pricing.html">Fiyatlar</a>
+    <a href="blog.html">Blog</a>
+    <a href="payment.html">Ödeme</a>
+    <a href="contact.html">İletişim</a>
+    <a href="gallery.html">Galeri</a>
+  </nav>
+</header>
+
+<section class="section container">
+<h1>Ödeme</h1>
+<form onsubmit="submitPayment(event)">
+  <label>İsim Soyisim:</label><input type="text" id="name" required><br>
+  <label>Email:</label><input type="email" id="email" required><br>
+  <label>Tutar:</label><input type="number" id="amount" required><br>
+  <label>Ödeme Yöntemi:</label>
+  <select id="method">
+    <option>Kredi Kartı</option>
+    <option>Havale / EFT</option>
+    <option>Kapıda Ödeme</option>
+  </select><br><br>
+  <button type="submit">Ödeme Yap</button>
+</form>
+</section>
+<footer>
+  <p>© 2025 Teknik Servis</p>
+  <div class="socials">
+    <a href="#"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.tiktok.com/@aaaaa3" target="_blank"><i class="fab fa-tiktok"></i></a>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

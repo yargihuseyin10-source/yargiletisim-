@@ -1,0 +1,1 @@
+function submitPayment(e){e.preventDefault();alert('Ödeme işlemi başarıyla simüle edildi ✅');}

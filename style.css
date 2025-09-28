@@ -1,0 +1,12 @@
+body{font-family:Poppins,Arial,sans-serif;background:#f5f5f5;margin:0;padding:0}
+header nav{display:flex;flex-wrap:wrap;gap:15px;background:#0b2a3b;padding:12px}
+header nav a{color:#fff;text-decoration:none;font-weight:600}
+header nav a:hover{color:#ff6600}
+.section.container{padding:20px}
+h1{color:#0b2a3b}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ddd;padding:8px}
+footer{background:#0b2a3b;padding:16px;text-align:center;color:#fff;margin-top:40px}
+footer .socials a{margin:0 8px;color:#fff}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery-item{background:#ccc;padding:40px;text-align:center;border-radius:8px}
